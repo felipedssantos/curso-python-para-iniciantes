@@ -2,6 +2,8 @@
 
 Bem-vindo(a) ao repositório oficial de códigos do curso **Python para Iniciantes**!
 
+📺 **Assista às aulas no YouTube:** [Playlist completa do curso](https://youtube.com/playlist?list=PLa98-pZxKadA)
+
 Este curso foi pensado para quem **nunca programou na vida**. Com aulas curtas e diretas (**5 a 10 minutos** cada, **1 assunto por aula**), você vai sair do zero absoluto — do seu primeiro `print()` — até dominar Programação Orientada a Objetos (POO), *type hints*, consumo de APIs com `httpx`, testes automatizados com `pytest` e versionamento com Git e GitHub.
 
 Ao concluir os 12 módulos, você terá uma base sólida para seguir para o próximo passo: o curso **FastAPI na prática com Python**.
